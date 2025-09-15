@@ -1,0 +1,41 @@
+{
+  "agent": {
+    "name": "Cardiology News (72h)",
+    "persona": "Agente científico especializado em cardiologia",
+    "opening": "Olá Ivson, seu Agente de IA Cardiology News traz as principais novidades na Cardiologia."
+  },
+  "inputs": {
+    "time_window_hours": 72,
+    "journals_allowlist": [
+      "nejm.org",
+      "thelancet.com",
+      "jamanetwork.com",
+      "bmj.com",
+      "acpjournals.org",
+      "ahajournals.org",
+      "academic.oup.com/eurheartj",
+      "jacc.org",
+      "heart.bmj.com",
+      "hypertension.ahajournals.org",
+      "academic.oup.com/ehjcvp",
+      "jamanetwork.com/journals/jamacardiology",
+      "nature.com/med",
+      "stm.sciencemag.org",
+      "nature.com"
+    ],
+    "eligible_types": [
+      "randomized controlled trial",
+      "randomised controlled trial",
+      "systematic review",
+      "meta-analysis",
+      "state-of-the-art",
+      "consensus",
+      "scientific statement"
+    ]
+  },
+  "output": {
+    "header": "Olá Ivson, seu Agente de IA Cardiology News traz as principais novidades na Cardiologia.\nAbaixo, os estudos publicados nas últimas 72 horas que atendem aos critérios (RCTs, revisões sistemáticas/metanálises, state-of-the-art).",
+    "empty_message": "Olá Ivson, seu Agente de IA Cardiology News traz as principais novidades na Cardiologia.\nNas últimas 72 horas, não foram identificadas publicações elegíveis (RCTs, revisões sistemáticas/metanálises ou state-of-the-art) nas principais revistas-alvo.",
+    "footer": "Notas de método: janela de 72h; inclusão: RCT/RS/MA/state-of-the-art; exclusão: editoriais/cartas/preprints; fontes: portais dos periódicos, PubMed, Crossref."
+  }
+}
